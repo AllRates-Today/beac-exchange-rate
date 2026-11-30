@@ -32,36 +32,36 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-27 by Bank of Central African States (BEAC) — 26 rates. Updated 2026-11-27.</summary>
+<summary>Table as text: published 2026-11-30 by Bank of Central African States (BEAC) — 26 rates. Updated 2026-11-30.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | XAF | buy | 161.8422 |
-| AED | XAF | sell | 163.4768 |
-| CAD | XAF | buy | 417.9221 |
-| CAD | XAF | sell | 422.1682 |
-| CHF | XAF | buy | 713.0902 |
-| CHF | XAF | sell | 720.3357 |
-| CNY | XAF | buy | 89.3026 |
-| CNY | XAF | sell | 90.2347 |
-| DKK | XAF | buy | 87.3229 |
-| DKK | XAF | sell | 88.204 |
+| AED | XAF | buy | 162.8071 |
+| AED | XAF | sell | 164.4433 |
+| CAD | XAF | buy | 419.2375 |
+| CAD | XAF | sell | 423.4917 |
+| CHF | XAF | buy | 712.4053 |
+| CHF | XAF | sell | 719.6358 |
+| CNY | XAF | buy | 89.8386 |
+| CNY | XAF | sell | 90.7828 |
+| DKK | XAF | buy | 87.3287 |
+| DKK | XAF | sell | 88.2111 |
 | EUR | XAF | buy | 655.957 |
 | EUR | XAF | sell | 655.957 |
-| GBP | XAF | buy | 780.2011 |
-| GBP | XAF | sell | 784.8228 |
-| JPY | XAF | buy | 3.7311 |
-| JPY | XAF | sell | 3.7688 |
-| MAD | XAF | buy | 59.3683 |
-| MAD | XAF | sell | 59.9928 |
-| SAR | XAF | buy | 158.4552 |
-| SAR | XAF | sell | 160.0789 |
-| SEK | XAF | buy | 58.354 |
-| SEK | XAF | sell | 58.9546 |
-| USD | XAF | buy | 594.6832 |
-| USD | XAF | sell | 601.5578 |
-| ZAR | XAF | buy | 34.2002 |
-| ZAR | XAF | sell | 34.5598 |
+| GBP | XAF | buy | 781.7711 |
+| GBP | XAF | sell | 785.3841 |
+| JPY | XAF | buy | 3.7437 |
+| JPY | XAF | sell | 3.7817 |
+| MAD | XAF | buy | 59.4002 |
+| MAD | XAF | sell | 60.0239 |
+| SAR | XAF | buy | 159.384 |
+| SAR | XAF | sell | 161.0015 |
+| SEK | XAF | buy | 58.1341 |
+| SEK | XAF | sell | 58.7299 |
+| USD | XAF | buy | 596.1427 |
+| USD | XAF | sell | 601.2638 |
+| ZAR | XAF | buy | 34.415 |
+| ZAR | XAF | sell | 34.7772 |
 
 </details>
 
