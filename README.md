@@ -32,36 +32,36 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-01 by Bank of Central African States (BEAC) — 26 rates. Updated 2026-12-02.</summary>
+<summary>Table as text: published 2026-12-02 by Bank of Central African States (BEAC) — 26 rates. Updated 2026-12-03.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | XAF | buy | 163.1408 |
-| AED | XAF | sell | 164.7886 |
-| CAD | XAF | buy | 420.2281 |
-| CAD | XAF | sell | 424.4897 |
-| CHF | XAF | buy | 712.4752 |
-| CHF | XAF | sell | 719.6987 |
-| CNY | XAF | buy | 90.0579 |
-| CNY | XAF | sell | 90.9907 |
-| DKK | XAF | buy | 87.324 |
-| DKK | XAF | sell | 88.2063 |
+| AED | XAF | buy | 163.4512 |
+| AED | XAF | sell | 165.0981 |
+| CAD | XAF | buy | 421.3539 |
+| CAD | XAF | sell | 425.6243 |
+| CHF | XAF | buy | 710.397 |
+| CHF | XAF | sell | 717.6147 |
+| CNY | XAF | buy | 90.165 |
+| CNY | XAF | sell | 91.1026 |
+| DKK | XAF | buy | 87.3322 |
+| DKK | XAF | sell | 88.2135 |
 | EUR | XAF | buy | 655.957 |
 | EUR | XAF | sell | 655.957 |
-| GBP | XAF | buy | 781.9397 |
-| GBP | XAF | sell | 789.8646 |
-| JPY | XAF | buy | 3.7474 |
-| JPY | XAF | sell | 3.7852 |
-| MAD | XAF | buy | 59.4797 |
-| MAD | XAF | sell | 60.0792 |
-| SAR | XAF | buy | 159.6803 |
-| SAR | XAF | sell | 161.3128 |
-| SEK | XAF | buy | 58.3123 |
-| SEK | XAF | sell | 58.9115 |
-| USD | XAF | buy | 598.8278 |
-| USD | XAF | sell | 603.972 |
-| ZAR | XAF | buy | 34.6426 |
-| ZAR | XAF | sell | 35.0074 |
+| GBP | XAF | buy | 781.8179 |
+| GBP | XAF | sell | 787.2476 |
+| JPY | XAF | buy | 3.7349 |
+| JPY | XAF | sell | 3.7727 |
+| MAD | XAF | buy | 59.496 |
+| MAD | XAF | sell | 60.1164 |
+| SAR | XAF | buy | 159.9386 |
+| SAR | XAF | sell | 161.5539 |
+| SEK | XAF | buy | 58.2946 |
+| SEK | XAF | sell | 58.8915 |
+| USD | XAF | buy | 597.7476 |
+| USD | XAF | sell | 602.8816 |
+| ZAR | XAF | buy | 34.4232 |
+| ZAR | XAF | sell | 34.7853 |
 
 </details>
 
