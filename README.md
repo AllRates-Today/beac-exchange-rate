@@ -32,36 +32,36 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-04 by Bank of Central African States (BEAC) — 26 rates. Updated 2026-12-05.</summary>
+<summary>Table as text: published 2026-12-07 by Bank of Central African States (BEAC) — 26 rates. Updated 2026-12-07.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | XAF | buy | 164.5018 |
-| AED | XAF | sell | 166.1593 |
-| CAD | XAF | buy | 423.0444 |
-| CAD | XAF | sell | 427.3321 |
-| CHF | XAF | buy | 708.8462 |
-| CHF | XAF | sell | 716.0403 |
-| CNY | XAF | buy | 90.5478 |
-| CNY | XAF | sell | 91.5009 |
-| DKK | XAF | buy | 87.338 |
-| DKK | XAF | sell | 88.2194 |
+| AED | XAF | buy | 164.08 |
+| AED | XAF | sell | 165.7374 |
+| CAD | XAF | buy | 423.7174 |
+| CAD | XAF | sell | 428.0147 |
+| CHF | XAF | buy | 706.3835 |
+| CHF | XAF | sell | 713.5524 |
+| CNY | XAF | buy | 90.3759 |
+| CNY | XAF | sell | 91.3184 |
+| DKK | XAF | buy | 87.3276 |
+| DKK | XAF | sell | 88.2087 |
 | EUR | XAF | buy | 655.957 |
 | EUR | XAF | sell | 655.957 |
-| GBP | XAF | buy | 781.8554 |
-| GBP | XAF | sell | 789.7889 |
-| JPY | XAF | buy | 3.7568 |
-| JPY | XAF | sell | 3.7951 |
-| MAD | XAF | buy | 59.3716 |
-| MAD | XAF | sell | 59.9934 |
-| SAR | XAF | buy | 160.9522 |
-| SAR | XAF | sell | 162.6099 |
-| SEK | XAF | buy | 58.0948 |
-| SEK | XAF | sell | 58.6938 |
-| USD | XAF | buy | 602.2426 |
-| USD | XAF | sell | 607.4164 |
-| ZAR | XAF | buy | 34.4244 |
-| ZAR | XAF | sell | 34.7884 |
+| GBP | XAF | buy | 783.0654 |
+| GBP | XAF | sell | 791.0018 |
+| JPY | XAF | buy | 3.7498 |
+| JPY | XAF | sell | 3.7876 |
+| MAD | XAF | buy | 59.2438 |
+| MAD | XAF | sell | 59.8582 |
+| SAR | XAF | buy | 160.5444 |
+| SAR | XAF | sell | 162.1738 |
+| SEK | XAF | buy | 58.1222 |
+| SEK | XAF | sell | 58.7199 |
+| USD | XAF | buy | 604.1613 |
+| USD | XAF | sell | 609.3528 |
+| ZAR | XAF | buy | 34.618 |
+| ZAR | XAF | sell | 34.9798 |
 
 </details>
 
