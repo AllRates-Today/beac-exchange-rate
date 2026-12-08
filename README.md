@@ -32,36 +32,36 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-07 by Bank of Central African States (BEAC) — 26 rates. Updated 2026-12-07.</summary>
+<summary>Table as text: published 2026-12-08 by Bank of Central African States (BEAC) — 26 rates. Updated 2026-12-08.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | XAF | buy | 164.08 |
-| AED | XAF | sell | 165.7374 |
-| CAD | XAF | buy | 423.7174 |
-| CAD | XAF | sell | 428.0147 |
-| CHF | XAF | buy | 706.3835 |
-| CHF | XAF | sell | 713.5524 |
-| CNY | XAF | buy | 90.3759 |
-| CNY | XAF | sell | 91.3184 |
-| DKK | XAF | buy | 87.3276 |
-| DKK | XAF | sell | 88.2087 |
+| AED | XAF | buy | 163.4349 |
+| AED | XAF | sell | 165.0898 |
+| CAD | XAF | buy | 421.1636 |
+| CAD | XAF | sell | 425.4266 |
+| CHF | XAF | buy | 703.6571 |
+| CHF | XAF | sell | 713.0729 |
+| CNY | XAF | buy | 89.9227 |
+| CNY | XAF | sell | 90.8815 |
+| DKK | XAF | buy | 87.3322 |
+| DKK | XAF | sell | 88.2135 |
 | EUR | XAF | buy | 655.957 |
 | EUR | XAF | sell | 655.957 |
-| GBP | XAF | buy | 783.0654 |
-| GBP | XAF | sell | 791.0018 |
-| JPY | XAF | buy | 3.7498 |
-| JPY | XAF | sell | 3.7876 |
-| MAD | XAF | buy | 59.2438 |
-| MAD | XAF | sell | 59.8582 |
-| SAR | XAF | buy | 160.5444 |
-| SAR | XAF | sell | 162.1738 |
-| SEK | XAF | buy | 58.1222 |
-| SEK | XAF | sell | 58.7199 |
-| USD | XAF | buy | 604.1613 |
-| USD | XAF | sell | 609.3528 |
-| ZAR | XAF | buy | 34.618 |
-| ZAR | XAF | sell | 34.9798 |
+| GBP | XAF | buy | 779.9959 |
+| GBP | XAF | sell | 787.901 |
+| JPY | XAF | buy | 3.7422 |
+| JPY | XAF | sell | 3.78 |
+| MAD | XAF | buy | 59.145 |
+| MAD | XAF | sell | 59.7525 |
+| SAR | XAF | buy | 159.8759 |
+| SAR | XAF | sell | 161.5144 |
+| SEK | XAF | buy | 58.2056 |
+| SEK | XAF | sell | 58.8059 |
+| USD | XAF | buy | 600.625 |
+| USD | XAF | sell | 605.7911 |
+| ZAR | XAF | buy | 34.5776 |
+| ZAR | XAF | sell | 34.9396 |
 
 </details>
 
