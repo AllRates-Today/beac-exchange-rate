@@ -32,36 +32,36 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-17 by Bank of Central African States (BEAC) — 26 rates. Updated 2026-12-17.</summary>
+<summary>Table as text: published 2026-12-18 by Bank of Central African States (BEAC) — 26 rates. Updated 2026-12-19.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | XAF | buy | 166.4441 |
-| AED | XAF | sell | 168.1212 |
-| CAD | XAF | buy | 422.7184 |
-| CAD | XAF | sell | 427.0055 |
-| CHF | XAF | buy | 700.0195 |
-| CHF | XAF | sell | 707.1231 |
-| CNY | XAF | buy | 91.0441 |
-| CNY | XAF | sell | 91.9964 |
+| AED | XAF | buy | 165.6289 |
+| AED | XAF | sell | 167.2765 |
+| CAD | XAF | buy | 421.8632 |
+| CAD | XAF | sell | 426.1443 |
+| CHF | XAF | buy | 702.4606 |
+| CHF | XAF | sell | 709.5816 |
+| CNY | XAF | buy | 90.7278 |
+| CNY | XAF | sell | 91.6829 |
 | DKK | XAF | buy | 87.3042 |
 | DKK | XAF | sell | 88.1851 |
 | EUR | XAF | buy | 655.957 |
 | EUR | XAF | sell | 655.957 |
-| GBP | XAF | buy | 780.5743 |
-| GBP | XAF | sell | 788.4759 |
-| JPY | XAF | buy | 3.7703 |
-| JPY | XAF | sell | 3.8086 |
-| MAD | XAF | buy | 59.2815 |
-| MAD | XAF | sell | 59.9028 |
-| SAR | XAF | buy | 162.8761 |
-| SAR | XAF | sell | 164.5501 |
-| SEK | XAF | buy | 57.3979 |
-| SEK | XAF | sell | 57.987 |
-| USD | XAF | buy | 609.7798 |
-| USD | XAF | sell | 615.023 |
-| ZAR | XAF | buy | 34.5517 |
-| ZAR | XAF | sell | 34.9161 |
+| GBP | XAF | buy | 779.1486 |
+| GBP | XAF | sell | 787.0263 |
+| JPY | XAF | buy | 3.7762 |
+| JPY | XAF | sell | 3.8146 |
+| MAD | XAF | buy | 58.9208 |
+| MAD | XAF | sell | 59.5204 |
+| SAR | XAF | buy | 162.1356 |
+| SAR | XAF | sell | 163.7896 |
+| SEK | XAF | buy | 57.7744 |
+| SEK | XAF | sell | 58.3664 |
+| USD | XAF | buy | 609.9442 |
+| USD | XAF | sell | 615.1889 |
+| ZAR | XAF | buy | 34.3935 |
+| ZAR | XAF | sell | 34.7554 |
 
 </details>
 
